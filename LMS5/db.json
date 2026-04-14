@@ -1,0 +1,313 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Миша",
+      "login": "misha67",
+      "email": "misha67@mail.ru",
+      "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+      "points": 4694,
+      "level": 47
+    },
+    {
+      "id": 2,
+      "name": "Саня",
+      "login": "sanya42",
+      "email": "sasa@mail.ru",
+      "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+      "points": 135,
+      "level": 1
+    }
+  ],
+  "teachers": [
+    {
+      "id": 1,
+      "name": "Виктор Корнеплод",
+      "login": "vitya228",
+      "email": "viktor@mail.ru",
+      "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3"
+    }
+  ],
+  "tests": [
+    {
+      "id": 1,
+      "title": "Математика",
+      "description": "Базовые знания",
+      "points": 10,
+      "questions": [
+        {
+          "question": "2 + 2 * 2 = ?",
+          "answer": "6"
+        },
+        {
+          "question": "Корень из 144?",
+          "answer": "12"
+        },
+        {
+          "question": "Градусов в прямом угле?",
+          "answer": "90"
+        },
+        {
+          "question": "5 в кубе?",
+          "answer": "125"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Python",
+      "description": "Основы Python",
+      "points": 15,
+      "questions": [
+        {
+          "question": "Функция вывода?",
+          "answer": "print"
+        },
+        {
+          "question": "Тип данных [1,2,3]?",
+          "answer": "list"
+        },
+        {
+          "question": "Цикл с предусловием?",
+          "answer": "while"
+        },
+        {
+          "question": "Длина списка?",
+          "answer": "len"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "География",
+      "description": "Столицы мира",
+      "points": 10,
+      "questions": [
+        {
+          "question": "Столица Франции?",
+          "answer": "париж"
+        },
+        {
+          "question": "Столица Японии?",
+          "answer": "токио"
+        },
+        {
+          "question": "Столица Германии?",
+          "answer": "берлин"
+        },
+        {
+          "question": "Столица Италии?",
+          "answer": "рим"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "проверка",
+      "description": "",
+      "points": 1488,
+      "questions": [
+        {
+          "question": "Саня?",
+          "answer": "тупой"
+        },
+        {
+          "question": "Кирилл?",
+          "answer": "очкошник"
+        },
+        {
+          "question": "Путин?",
+          "answer": "вор"
+        }
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "id": 1,
+      "name": "Первый тест",
+      "desc": "Пройти первый тест",
+      "reward": 20,
+      "icon": ""
+    },
+    {
+      "id": 2,
+      "name": "Отличник",
+      "desc": "Набрать 100 очков",
+      "reward": 50,
+      "icon": ""
+    },
+    {
+      "id": 3,
+      "name": "Мастер",
+      "desc": "Пройти 5 тестов",
+      "reward": 100,
+      "icon": ""
+    }
+  ],
+  "student_achievements": [
+    {
+      "student_id": 1,
+      "achievement_id": 1
+    },
+    {
+      "student_id": 1,
+      "achievement_id": 3
+    },
+    {
+      "student_id": 1,
+      "achievement_id": 2
+    },
+    {
+      "student_id": 2,
+      "achievement_id": 1
+    },
+    {
+      "student_id": 2,
+      "achievement_id": 3
+    }
+  ],
+  "test_results": [
+    {
+      "student_id": 1,
+      "test_id": 1,
+      "question_index": 0,
+      "correct": true,
+      "points_earned": 10
+    },
+    {
+      "student_id": 1,
+      "test_id": 1,
+      "question_index": 1,
+      "correct": true,
+      "points_earned": 10
+    },
+    {
+      "student_id": 1,
+      "test_id": 1,
+      "question_index": 2,
+      "correct": true,
+      "points_earned": 10
+    },
+    {
+      "student_id": 1,
+      "test_id": 1,
+      "question_index": 3,
+      "correct": false,
+      "points_earned": 0
+    },
+    {
+      "student_id": 1,
+      "test_id": 2,
+      "question_index": 0,
+      "correct": true,
+      "points_earned": 15
+    },
+    {
+      "student_id": 1,
+      "test_id": 2,
+      "question_index": 1,
+      "correct": false,
+      "points_earned": 0
+    },
+    {
+      "student_id": 1,
+      "test_id": 2,
+      "question_index": 2,
+      "correct": true,
+      "points_earned": 15
+    },
+    {
+      "student_id": 1,
+      "test_id": 2,
+      "question_index": 3,
+      "correct": false,
+      "points_earned": 0
+    },
+    {
+      "student_id": 2,
+      "test_id": 1,
+      "question_index": 0,
+      "correct": false,
+      "points_earned": 0
+    },
+    {
+      "student_id": 2,
+      "test_id": 1,
+      "question_index": 1,
+      "correct": false,
+      "points_earned": 0
+    },
+    {
+      "student_id": 2,
+      "test_id": 1,
+      "question_index": 2,
+      "correct": false,
+      "points_earned": 0
+    },
+    {
+      "student_id": 2,
+      "test_id": 1,
+      "question_index": 3,
+      "correct": false,
+      "points_earned": 0
+    },
+    {
+      "student_id": 2,
+      "test_id": 2,
+      "question_index": 0,
+      "correct": true,
+      "points_earned": 15
+    },
+    {
+      "student_id": 2,
+      "test_id": 2,
+      "question_index": 1,
+      "correct": false,
+      "points_earned": 0
+    },
+    {
+      "student_id": 2,
+      "test_id": 2,
+      "question_index": 2,
+      "correct": false,
+      "points_earned": 0
+    },
+    {
+      "student_id": 2,
+      "test_id": 2,
+      "question_index": 3,
+      "correct": false,
+      "points_earned": 0
+    },
+    {
+      "student_id": 1,
+      "test_id": 4,
+      "question_index": 0,
+      "correct": true,
+      "points_earned": 1488
+    },
+    {
+      "student_id": 1,
+      "test_id": 4,
+      "question_index": 1,
+      "correct": true,
+      "points_earned": 1488
+    },
+    {
+      "student_id": 1,
+      "test_id": 4,
+      "question_index": 2,
+      "correct": true,
+      "points_earned": 1488
+    }
+  ],
+  "next_ids": {
+    "student": 4,
+    "teacher": 2
+  },
+  "admin": {
+    "login": "admin",
+    "password": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918"
+  }
+}
